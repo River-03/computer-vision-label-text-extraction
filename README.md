@@ -2,7 +2,6 @@
 
 A complete OCR-style pipeline built from scratch with NumPy/OpenCV primitives: from a noisy photograph of an equipment label to a recognized text string — image cleaning, binarization, segmentation, template matching, and character/string recognition, plus controlled ablation experiments.
 
-*Course project — Hamedan University of Technology, Fall 1405 (2026–27). Instructor: Dr. Mehdi Seifipour · Designed by: Parham Heydarian, Sepehr Jamali · Edited by: Amir Mirzaei Movahed.*
 
 ## Pipeline stages
 
