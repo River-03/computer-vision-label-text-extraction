@@ -1,0 +1,4 @@
+﻿experiment,n,exact_count,exact_accuracy,cer,failures
+1- the full run on the input,20,5,0.25,0.26,0
+2- the segmentation+recognition on the reference mask,20,4,0.2,0.28,0
+3- the recognition on the oracle crops,20,4,0.2,0.28,0

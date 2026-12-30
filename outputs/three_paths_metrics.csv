@@ -1,0 +1,10 @@
+﻿path,split,n,exact_accuracy,cer,failures
+baseline,dev,5,0.4,0.1724,0
+baseline,eval,15,0.2,0.338,0
+baseline,all,20,0.25,0.29,0
+A,dev,5,0.4,0.1724,0
+A,eval,15,0.2,0.2958,0
+A,all,20,0.25,0.26,0
+B,dev,5,0.2,0.2759,0
+B,eval,15,0.2,0.4507,0
+B,all,20,0.2,0.4,0

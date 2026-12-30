@@ -1,0 +1,52 @@
+{
+  "pipeline": {
+    "canvas": 48,
+    "margin": 3,
+    "speck_max_area": 3,
+    "line_width_frac": 0.6,
+    "line_h_frac": 0.4,
+    "iou_thr": 0.5,
+    "template_dilate": true,
+    "stretch_lo": 2,
+    "stretch_hi": 98,
+    "sauvola_window": 15,
+    "sauvola_k": 0.25,
+    "seed_rule": "1405000 + numeric ID"
+  },
+  "selected_path": "A",
+  "selection_rule": "the minimum dev aggregate CER; on a tie the simpler path (A) is preferred",
+  "dev_cer": {
+    "baseline": 0.1724,
+    "A": 0.1724,
+    "B": 0.2759
+  },
+  "mask_configs": {
+    "baseline": {
+      "path": "baseline",
+      "threshold_method": "otsu"
+    },
+    "A": {
+      "path": "A",
+      "threshold_method": "otsu",
+      "speck_max_area": 3,
+      "sauvola_window": 15,
+      "sauvola_k": 0.25
+    },
+    "B": {
+      "path": "B",
+      "threshold_method": "sauvola",
+      "sauvola_window": 15,
+      "sauvola_k": 0.25,
+      "stretch_lo": 2,
+      "stretch_hi": 98,
+      "speck_max_area": 3
+    }
+  },
+  "corruption_recipe": {
+    "seed_rule": "1405000 + numeric ID",
+    "density": 0.012,
+    "illumination": "clip(0.82*I+12,0,255) -> uint8 (trunc)",
+    "sampling": "default_rng(seed).choice(k, replace=False); pepper=floor(k/2) first"
+  },
+  "notes": "No per-ID special tuning exists; all the rules are image-based and general."
+}

@@ -1,0 +1,4 @@
+﻿split,n,exact_accuracy,cer,seg_precision,seg_recall,count_agreement,failures
+dev,5,0.4,0.1724,1.0,1.0,1.0,0
+eval,15,0.2,0.2958,1.0,1.0,1.0,0
+all,20,0.25,0.26,1.0,1.0,1.0,0
